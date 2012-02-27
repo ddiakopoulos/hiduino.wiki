@@ -44,7 +44,7 @@ Look through the README.txt file located in this directory. It mentions that tha
 
       avrdude -p at90usb82 -F -P usb -c avrispmkii -U flash:w:UNO-dfu_and_usbserial_combined.hex -U lfuse:w:0xFF:m -U hfuse:w:0xD9:m -U efuse:w:0xF4:m -U lock:w:0x0F:m
 
-Navigate to the above directory (using a command prompt) and execute the command. Assuming the ISP cable is connected and the firmware is correct (Uno vs. Mega), avrdude will take about 8-10 seconds to flash the 8u2. This test will be successful if it is still possible to upload a sketch to the board via the Arduino IDE. Good luck! 
+Navigate to the above directory and execute the command. Assuming the ISP cable is connected and the firmware can be found in the same directory, avrdude will take about 4-5 seconds to flash the 8u2. This test will be successful if it is still possible to upload a sketch to the board via the Arduino IDE. Good luck! 
 
 = Optional: Setting up LUFA & Compiling =
 For most users, compiling HIDUINO is unnecessary. One of the most useful reasons for doing so is to rename a HIDUINO device. The precompiled HIDUINO firmwares enumerate to a computer as "HIDUINO." Compiling from scratch lets users rename their devices by changing a single string located in the Descriptors.c file, located on line 266 (or close by). 
