@@ -61,13 +61,13 @@ Take the entire project folder and move it into
 
      HIDUINO\LUFA 101122\Projects
 
-This is necessary for the makefile to find the LUFA library. Depending on your target device (Uno and Mega2560), the makefile in the project-name directory should be edited to specify. This is done by commenting or un-commenting lines 70 or 72. The default device is the Mega2560. 
+This is necessary for the makefile to find LUFA.
 
 Once a HIDUINO project directory (in this case HIDUINO_MIDI) has been moved into the LUFA Projects directory, navigate to that folder and execute
 
      make
 
-Both WinAVR and CrossPack come with AVR-GCC; the entire project should compile in 5-10 seconds. Once complete, it will output as an intel-formatted .hex file in the same directory compatible to burn with avrdude. 
+Both WinAVR and CrossPack come with AVR-GCC; the entire project should compile in 5-10 seconds. Once complete, it will output as an intel-formatted .hex, ready to flash with avrdude.
 
 = Flashing Arduino Sketches =
 Since the Arduino will no doubt be interfacing with your own electronics/sensors/robots, you'll want to flash your Arduino sketch first. For the primary Arduino ATmega328 chip to communicate internally with the ATmega 8u2, we use old-school serial-based MIDI. This is done through the most popular Arduino MIDI library (listed at the top of the guide). 
