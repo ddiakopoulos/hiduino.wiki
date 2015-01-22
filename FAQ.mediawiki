@@ -26,7 +26,7 @@ Somewhere around rev. 92, the project scrapped the included MIDI library in favo
 ----
 
 === Other similar projects out there? ===
-In February 2011 [http://web.mac.com/kuwatay/morecat_lab./MocoLUFA.html MocoLUFA] was released, offering specific functionality for MIDI on the Arduino UNO. [http://hunt.net.nz/users/darran/ Darran Hunt] has recently assembled a few firmwares as well. 
+In February 2011 [http://morecatlab.akiba.coocan.jp/morecat_lab/MocoLUFA.html MocoLUFA] was released, offering specific functionality for MIDI on the Arduino UNO. [http://hunt.net.nz/users/darran/ Darran Hunt] has recently assembled a few firmwares as well. 
 
 ----
 
